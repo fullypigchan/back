@@ -31,4 +31,4 @@ Controller → Service → DAO → Mapper(XML) 계층 구조이며, 화면 요�
 ## 🔗 Related
 
 - 프론트(퍼블리싱): [front](https://github.com/fullypigchan/front)
-- AWS 배포본: [trycatch-oracle](https://github.com/fullypigchan/trycatch-oracle)
+- 배포본(Oracle Cloud + TiDB, AI 추천·RAG 상담봇): [trycatch-oracle](https://github.com/fullypigchan/trycatch-oracle)
